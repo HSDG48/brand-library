@@ -21,7 +21,7 @@ Web: [leedtech.es](https://leedtech.es) · Brand page: [https://hsdg48.github.io
 - **Brand guide:** [Brand guide · English](guide/leedtech-brand-guidelines-en.pdf) · [Read online · English](guide/index.en.html) · [Brand guide · Español](guide/leedtech-brand-guidelines-es.pdf) · [Read online · Español](guide/index.html)
 - **Business profile:** [Business profile · English](profile/leedtech-business-profile-en.pdf) · [Profile text · English](profile/leedtech-business-profile-en.md) · [Business profile · Español](profile/leedtech-business-profile-es.pdf) · [Profile text · Español](profile/leedtech-business-profile-es.md)
 - **Stationery:** [Letterhead (co-brand)](stationery/letterhead-cobrand-en.pdf) · [Email signature (co-brand)](stationery/email-signature-cobrand-en.html) · [Business card (co-brand)](stationery/business-card-cobrand-en-preview.png) · [Letterhead (standard)](stationery/letterhead-standard-en.pdf) · [Email signature (standard)](stationery/email-signature-standard-en.html) · [Business card (standard)](stationery/business-card-standard-en-preview.png)
-- **Print:** [Candidate flyer A5](print/flyer-candidatos-en-preview.png)
+- **Print:** [Candidate flyer A5](print/flyer-candidatos-blanco-preview.png)
 - **Icons:** [Favicon](icons/favicon.svg) · [Favicon](icons/favicon.ico) · [Apple touch icon](icons/apple-touch-icon.png) · [App icon 192](icons/icon-192.png) · [App icon 512](icons/icon-512.png) · [App icon 512 maskable](icons/icon-maskable-512.png) · [Web manifest](icons/site.webmanifest)
 - **Social media images:** [`social/`](social/)
 
@@ -42,7 +42,7 @@ Web: [leedtech.es](https://leedtech.es) · Página de marca: [https://hsdg48.git
 - **Manual de marca:** [Manual de marca · Español](guide/leedtech-brand-guidelines-es.pdf) · [Leer online · Español](guide/index.html) · [Manual de marca · English](guide/leedtech-brand-guidelines-en.pdf) · [Leer online · English](guide/index.en.html)
 - **Perfil de empresa:** [Perfil de empresa · Español](profile/leedtech-business-profile-es.pdf) · [Texto del perfil · Español](profile/leedtech-business-profile-es.md) · [Perfil de empresa · English](profile/leedtech-business-profile-en.pdf) · [Texto del perfil · English](profile/leedtech-business-profile-en.md)
 - **Papelería:** [Papel con membrete (co-brand)](stationery/letterhead-cobrand-es.pdf) · [Firma de email (co-brand)](stationery/email-signature-cobrand-es.html) · [Tarjeta de visita (co-brand)](stationery/business-card-cobrand-es-preview.png) · [Papel con membrete (estándar)](stationery/letterhead-standard-es.pdf) · [Firma de email (estándar)](stationery/email-signature-standard-es.html) · [Tarjeta de visita (estándar)](stationery/business-card-standard-es-preview.png)
-- **Impresión:** [Flyer para candidatos A5](print/flyer-candidatos-es-preview.png)
+- **Impresión:** [Flyer para candidatos A5](print/flyer-candidatos-blanco-preview.png)
 - **Iconos:** [Favicon](icons/favicon.svg) · [Favicon](icons/favicon.ico) · [Apple touch icon](icons/apple-touch-icon.png) · [App icon 192](icons/icon-192.png) · [App icon 512](icons/icon-512.png) · [App icon 512 maskable](icons/icon-maskable-512.png) · [Web manifest](icons/site.webmanifest)
 - **Imágenes para redes sociales:** [`social/`](social/)
 

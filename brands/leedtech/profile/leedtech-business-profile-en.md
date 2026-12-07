@@ -26,4 +26,4 @@ Grupo Lanak brings together HR and services companies: Lanak (temporary staffing
 - Web: https://leedtech.es
 - Email: info@leedtech.es
 - Phone: +34 697 987 900
-- Address: Carrer de Sant Pau, 115 · 08001 Barcelona
+- Address: Carrer de Sant Pau, 115, Local 1 · 08001 Barcelona

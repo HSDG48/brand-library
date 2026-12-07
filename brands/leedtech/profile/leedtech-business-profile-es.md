@@ -26,4 +26,4 @@ El Grupo Lanak reúne empresas de recursos humanos y servicios: Lanak (trabajo t
 - Web: https://leedtech.es
 - Email: info@leedtech.es
 - Teléfono: +34 697 987 900
-- Dirección: Carrer de Sant Pau, 115 · 08001 Barcelona
+- Dirección: Carrer de Sant Pau, 115, Local 1 · 08001 Barcelona
