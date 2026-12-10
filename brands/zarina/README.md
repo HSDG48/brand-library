@@ -10,7 +10,7 @@
 
 Zarina is an online fashion marketplace in Spain: shops and brands sell their clothes in one place, and you buy everything with one account, one payment and one delivery. Women's fashion first, with shoes, bags, jewellery and modest wear, plus men and kids.
 
-Web: [www.zarina.es](https://www.zarina.es) · Brand page: [https://hsdg48.github.io/brand-library/brands/zarina/](https://hsdg48.github.io/brand-library/brands/zarina/)
+Web: [thezarina.com](https://thezarina.com) · Brand page: [https://hsdg48.github.io/brand-library/brands/zarina/](https://hsdg48.github.io/brand-library/brands/zarina/)
 
 **Logos:** [`logo/svg/`](logo/svg/) (SVG) · [`logo/png/`](logo/png/) (PNG, 512–4096 px)
 
@@ -29,7 +29,7 @@ Web: [www.zarina.es](https://www.zarina.es) · Brand page: [https://hsdg48.githu
 
 Zarina es un marketplace de moda online en España: tiendas y marcas venden su ropa en un solo lugar y tú compras todo con una cuenta, un pago y un envío. Moda de mujer primero, con calzado, bolsos, joyería y moda modesta, y también hombre y niños.
 
-Web: [www.zarina.es](https://www.zarina.es) · Página de marca: [https://hsdg48.github.io/brand-library/brands/zarina/index.es.html](https://hsdg48.github.io/brand-library/brands/zarina/index.es.html)
+Web: [thezarina.com](https://thezarina.com) · Página de marca: [https://hsdg48.github.io/brand-library/brands/zarina/index.es.html](https://hsdg48.github.io/brand-library/brands/zarina/index.es.html)
 
 **Logotipos:** [`logo/svg/`](logo/svg/) (SVG) · [`logo/png/`](logo/png/) (PNG, 512–4096 px)
 

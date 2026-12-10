@@ -23,7 +23,7 @@ Official logos, brand guides and media files for our brands. Free to download fo
 | [Subhani Impex](brands/subhani-impex/) | Gateway to Global Business Growth | [subhaniimpex.com](https://subhaniimpex.com) |
 | [Grupo Verto5](brands/grupo-verto5/) | Full project control | [grupoverto5.com](https://grupoverto5.com) |
 | [Grupo Espak](brands/grupo-espak/) | Trade without borders | [grupoespak.com](https://grupoespak.com) |
-| [Zarina Marketplace](brands/zarina/) | All of fashion, one place | [www.zarina.es](https://www.zarina.es) |
+| [Zarina Marketplace](brands/zarina/) | All of fashion, one place | [thezarina.com](https://thezarina.com) |
 
 **In every kit:** Logos in every layout and colour, SVG and transparent PNG · Brand guide, PDF and web, in Spanish and English · Business profile with ready-to-copy company text · Colours, fonts, favicons, social images and stationery.
 
@@ -50,7 +50,7 @@ Logotipos oficiales, manuales de marca y archivos para medios de nuestras marcas
 | [Subhani Impex](brands/subhani-impex/) | Gateway to Global Business Growth | [subhaniimpex.com](https://subhaniimpex.com) |
 | [Grupo Verto5](brands/grupo-verto5/) | Control total del proyecto | [grupoverto5.com](https://grupoverto5.com) |
 | [Grupo Espak](brands/grupo-espak/) | Comercio sin fronteras | [grupoespak.com](https://grupoespak.com) |
-| [Zarina Marketplace](brands/zarina/) | Toda la moda, un solo lugar | [www.zarina.es](https://www.zarina.es) |
+| [Zarina Marketplace](brands/zarina/) | Toda la moda, un solo lugar | [thezarina.com](https://thezarina.com) |
 
 **En cada kit:** Logotipos en todas las versiones y colores, SVG y PNG transparente · Manual de marca, PDF y web, en español e inglés · Perfil de empresa con textos listos para copiar · Colores, tipografías, favicons, imágenes para redes y papelería.
 
